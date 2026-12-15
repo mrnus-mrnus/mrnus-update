@@ -1,0 +1,14 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-2/MrnusKasa-2.apk",
+  "sha256": "e0719ad2d47e552edfde4a7ddc1815b8a49007bd37cecc782ba20ad317cf95de",
+  "sizeBytes": 7082188,
+  "changelog": [
+    "První veřejná verze podepsaná produkčním klíčem MrnusKasy.",
+    "Kontrola aktualizací zobrazuje stav GitHubu a konkrétní důvod chyb."
+  ],
+  "releaseDate": "2026-12-15T22:33:55Z",
+  "mandatory": false,
+  "minSupportedVersionCode": 2
+}
