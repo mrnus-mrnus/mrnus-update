@@ -1,13 +1,15 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-3/MrnusKasa-3.apk",
-  "sha256": "b386328829677e521f0aebcdc2458a50d9340857b7c4a95923a46d71013e1647",
-  "sizeBytes": 7082144,
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-4/MrnusKasa-4.apk",
+  "sha256": "4ea76ed2a22ba8bfce40cb63232600606bb02f8a2bd865354cc91e927cc93488",
+  "sizeBytes": 7279032,
   "changelog": [
-    "Odebráno logo z horní lišty kalkulačky v režimu na šířku."
+    "Po místním uložení platby můžete pokračovat v prodeji i při výpadku spojení s EET.",
+    "Stav čekajících dokladů najdete nad účtem. Odeslání lze zopakovat i ručně.",
+    "Obnova zálohy upozorní na nevyřízené doklady EET a nepřepíše historii aktivní firmy."
   ],
-  "releaseDate": "2026-12-15T23:22:36Z",
+  "releaseDate": "2026-12-19T08:28:48Z",
   "mandatory": false,
   "minSupportedVersionCode": 2
 }
