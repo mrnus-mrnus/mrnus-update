@@ -1,15 +1,15 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-4/MrnusKasa-4.apk",
-  "sha256": "4ea76ed2a22ba8bfce40cb63232600606bb02f8a2bd865354cc91e927cc93488",
-  "sizeBytes": 7279032,
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-5/MrnusKasa-5.apk",
+  "sha256": "3ec8f6acbf17164ad89f9708ce995b2d8cfcfdc57e4f96b78134ce9dbbaa3533",
+  "sizeBytes": 7281174,
   "changelog": [
-    "Po místním uložení platby můžete pokračovat v prodeji i při výpadku spojení s EET.",
-    "Stav čekajících dokladů najdete nad účtem. Odeslání lze zopakovat i ručně.",
-    "Obnova zálohy upozorní na nevyřízené doklady EET a nepřepíše historii aktivní firmy."
+    "Z otevřeného účtu lze červeným košem odebrat po jednom kusu. Cena položky i účtu se přepočítá okamžitě.",
+    "Po odebrání poslední položky se vyprázdní účet včetně spropitného. Tlačítko Nový prodej bylo odstraněno.",
+    "Na šířku jsou platební metody přímo pod účtem. Na prodejní obrazovce je hlavička s volbou firmy dostupná na výšku."
   ],
-  "releaseDate": "2026-12-19T08:28:48Z",
+  "releaseDate": "2026-12-21T07:13:50Z",
   "mandatory": false,
   "minSupportedVersionCode": 2
 }
