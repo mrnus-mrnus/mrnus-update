@@ -1,15 +1,16 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-5/MrnusKasa-5.apk",
-  "sha256": "3ec8f6acbf17164ad89f9708ce995b2d8cfcfdc57e4f96b78134ce9dbbaa3533",
-  "sizeBytes": 7281174,
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/mrnus-mrnus/mrnus-update/releases/download/mrnuskasa-stable-6/MrnusKasa-6.apk",
+  "sha256": "ae3e05d8e5199c22402bd35541e0095d903cf8eae42f710b82acc6bab3b6a43d",
+  "sizeBytes": 7322582,
   "changelog": [
-    "Z otevřeného účtu lze červeným košem odebrat po jednom kusu. Cena položky i účtu se přepočítá okamžitě.",
-    "Po odebrání poslední položky se vyprázdní účet včetně spropitného. Tlačítko Nový prodej bylo odstraněno.",
-    "Na šířku jsou platební metody přímo pod účtem. Na prodejní obrazovce je hlavička s volbou firmy dostupná na výšku."
+    "Zákaznický displej nyní podporuje ruční párování šestimístným kódem pro zařízení bez kamery.",
+    "Opraveno připojení displeje při ručním zadání adresy a zobrazování skutečného stavu spojení.",
+    "Přidána automatická detekce síťové adresy, správa spárovaných zařízení a obnovení spojení po výpadku.",
+    "Vylepšena kompatibilita stránky displeje se staršími prohlížeči a zobrazení na celé obrazovce."
   ],
-  "releaseDate": "2026-12-21T07:13:50Z",
+  "releaseDate": "2026-12-22T18:52:25Z",
   "mandatory": false,
   "minSupportedVersionCode": 2
 }
